@@ -3,8 +3,9 @@ message: "Si utilizas este material, cítalo así:"
 title: "Geomática General · Chile 2026"
 type: software
 authors:
-  - family-names: "Arias Carrasco"
-    given-names: "Ian Franco"
+  - family-names: "Arias-Carrasco"
+    given-names: "Ian"
+    orcid: "https://orcid.org/0009-0000-6518-7572"
 date-released: 2026-10-26
 version: "2026.1"
 license: CC-BY-4.0
@@ -15,7 +16,8 @@ preferred-citation:
   type: book
   title: "Geomática General · Chile 2026"
   authors:
-    - family-names: "Arias Carrasco"
-      given-names: "Ian Franco"
+    - family-names: "Arias-Carrasco"
+      given-names: "Ian"
+      orcid: "https://orcid.org/0009-0000-6518-7572"
   year: 2026
   url: "https://ayam-arias.github.io/geoia-geomatica-general-2026"

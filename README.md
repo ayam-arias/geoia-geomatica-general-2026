@@ -84,4 +84,8 @@ Activa: **Settings → Pages → Source: Deploy from a branch → `gh-pages` / r
 **Ian Franco Arias Carrasco** — Geomático y docente · RPAS DGAC
 GeoIAN · Análisis Geoespacial · [GitHub](https://github.com/ayam-arias) · [LinkedIn](https://www.linkedin.com/in/ian-arias/) · [Instagram @_geoia.n](https://www.instagram.com/_geoia.n/)
 
-> Cómo citar: Arias Carrasco, I. (2026). *Geomática General · Chile 2026* [Libro en línea]. GitHub. https://github.com/ayam-arias/geoia-geomatica-general-2026
+> Cómo citar: Arias-Carrasco, I. (2026). *Geomática General · Chile 2026* [Libro en línea]. GitHub. https://github.com/ayam-arias/geoia-geomatica-general-2026
+
+## Uso de IA
+
+Parte del código y de los textos se desarrolló con asistencia de Claude (Anthropic). El autor es responsable del contenido.
